@@ -6,5 +6,5 @@ comes with a autodependency installer and works on all operating systems with th
 One of my first python projects so sorry if the code looks shitty it was very basic it was a test for myself. 
 
 
-#DECRYPT
+# DECRYPT
 HAS A BUILD IN DECRYPTER
